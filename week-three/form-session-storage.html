@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Supplier - Mayondo Wood & Furniture</title>
+</head>
+<body>
+  <h2>Add Supplier</h2>
+
+  <form id="supplierForm">
+    <label>Supplier Name:</label>
+    <input type="text" id="supplierName"><br><br>
+
+    <label>Contact:</label>
+    <input type="text" id="supplierContact"><br><br>
+
+    <button type="submit">Save Supplier</button>
+  </form>
+
+  <script>
+    // Load saved form data from sessionStorage if it exists
+    document.getElementById("supplierName").value = sessionStorage.getItem("supplierName") || "";
+    document.getElementById("supplierContact").value = sessionStorage.getItem("supplierContact") || "";
+
+    // Save input to sessionStorage whenever user types
+    document.getElementById("supplierName").addEventListener("input", function () {
+      sessionStorage.setItem("supplierName", this.value);
+    });
+
+    document.getElementById("supplierContact").addEventListener("input", function () {
+      sessionStorage.setItem("supplierContact", this.value);
+    });
+
+    // Handle form submission
+    document.getElementById("supplierForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      alert("Supplier saved: " + sessionStorage.getItem("supplierName"));
+      sessionStorage.clear(); // Clear after saving
+    });
+  </script>
+</body>
+</html>

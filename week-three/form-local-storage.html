@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayondo Wood & Furniture - Customer Form</title>
+</head>
+<body>
+    <h1 style="text-align: center;" >Mayondo Wood & Furniture Limited</h1>
+    <h2>Customer Order Form</h2>
+
+    <form id="orderForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="text" id="phone" name="phone" required><br><br>
+
+        <label for="product">Product:</label>
+        <select id="product" name="product" required>
+            <option value="">-- Select Product --</option>
+            <option value="Wooden Table">Wooden Table</option>
+            <option value="Office Chair">Office Chair</option>
+            <option value="Bed Frame">Bed Frame</option>
+            <option value="Wardrobe">Wardrobe</option>
+        </select><br><br>
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" min="1" required><br><br>
+
+        <button type="submit">Save Order</button>
+    </form>
+
+    <h3>Saved Orders:</h3>
+    <ul id="orderList"></ul>
+
+    <script src="form-local-storage.js"></script>
+</body>
+</html>
+<!--min='1' menas minimum allowed value for the number input.
+so in this cae user cannot enter a number less than 1
+
+2.required means the feild must be filledbefore the form can be submitted.
+-->

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <form id="orderform">
+    <label class="customername">Customer Name:<input type="text" id="customer"></label>
+    <br><br>
+    <select class="form-select" id="furniture"><br>
+  <option value=""> select  Your Sutitable Furniture </option>
+  <option value="Chair">Chair</option>
+  <option value="Table">Table</option>
+  <option value="Bed">Bed</option>
+</select>
+
+<label>Price Per Item: <input type="number" id="price"></label> <br><br>
+<label>Quantity: <input type="number" id="quantity"></label>
+<br>
+ <button id="calcBtn">Calculate total</button> <br>
+<p id="total"></p>
+   <br>
+   <button type ="submit" id="orderBtn">Place order!</button>
+   </form>
+   
+   <script src="events2.js"></script>
+</body>
+</html>
